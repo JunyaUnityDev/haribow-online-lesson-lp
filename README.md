@@ -63,7 +63,7 @@ Google Form（https://forms.gle/TSrVRYBXmF4NHcK59）。`index.html` 末尾 `.app
 
 ## Square 決済リンク
 
-`payment.html` のボタンは Square の定期課金リンク（ロードマップ https://square.link/u/F3QD7lyU ／ フィードバック https://square.link/u/ArdgDXEg）。2026/12/01設定済み。
+`payment.html` のボタンは Square の定期課金リンク（ロードマップ https://square.link/u/GCoITn4k ／ フィードバック https://square.link/u/MlgQ03Eg）。2026/12/01設定済み。
 
 ## 親プロジェクトとの連携
 
