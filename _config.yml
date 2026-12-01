@@ -3,6 +3,9 @@ tagline: 続けられる、ダブルダッチ
 description: 世界一のダブルダッチチームHARIBOWのオンラインスクール。技を順番に練習できるロードマップで、ひとりでも続けられる。月2,000円（税込）から。
 url: https://online.haribow.com
 baseurl: ""
+locale: ja_JP
+lang: ja
+image: /assets/images/hero-poster.jpg
 
 markdown: kramdown
 highlighter: rouge

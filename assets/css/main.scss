@@ -2378,6 +2378,7 @@ img {
 }
 
 /* フィードバックプランだけにある項目（2026/12/01） */
+.pricing-list li.plan-extra:before { content: "＋ " !important; }
 .pricing-list li.plan-extra {
   color: $color-terracotta;
   font-weight: 700;
