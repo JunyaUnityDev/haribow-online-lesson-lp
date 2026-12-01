@@ -2386,3 +2386,11 @@ img {
   padding-top: .9em;
   margin-top: .3em;
 }
+
+/* 特商法表記・フッターリンク（2026/12/01） */
+.legal-list { display: grid; grid-template-columns: 11em 1fr; gap: 0; margin: 0;
+  dt, dd { padding: 14px 0; border-bottom: 1px solid $color-line; font-size: 14px; line-height: 1.8; margin: 0; }
+  dt { font-weight: 700; padding-right: 16px; }
+}
+@media (max-width: 768px) { .legal-list { grid-template-columns: 1fr; dt { border-bottom: none; padding-bottom: 0; } } }
+.footer-links { font-size: 12px; margin: 6px 0; a { color: inherit; text-decoration: underline; } }
