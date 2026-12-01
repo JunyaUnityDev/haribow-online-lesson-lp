@@ -63,7 +63,7 @@ Google Form（https://forms.gle/TSrVRYBXmF4NHcK59）。`index.html` 末尾 `.app
 
 ## Square 決済リンク
 
-`payment.html` の `href="SQUARE_LINK_ROADMAP"` / `href="SQUARE_LINK_FEEDBACK"` をSquareの定期課金チェックアウトURLに差し替える（未設定のままだとボタンが動かない）。
+`payment.html` のボタンは Square の定期課金リンク（ロードマップ https://square.link/u/F3QD7lyU ／ フィードバック https://square.link/u/ArdgDXEg）。2026/12/01設定済み。
 
 ## 親プロジェクトとの連携
 

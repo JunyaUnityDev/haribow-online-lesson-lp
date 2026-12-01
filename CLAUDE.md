@@ -57,7 +57,7 @@
 | チーム実績更新 | `index.html` の `.team` セクション（`.team-facts` / `.creds-list` 内 ul） |
 | サービス内容変更 | `index.html` の `.services-grid` |
 | 料金・プラン変更 | `index.html` の `.plans-grid`（`.pricing-amount` `.pricing-list`）と `.plan-compare`、FAQ、**`payment.html` の `.plans-grid` も同時に** |
-| Square決済リンク設定 | `payment.html` の `SQUARE_LINK_ROADMAP` / `SQUARE_LINK_FEEDBACK` |
+| Square決済リンク | `payment.html` のボタン（ロードマップ https://square.link/u/F3QD7lyU ／ フィードバック https://square.link/u/ArdgDXEg。GASの setupRoadmapPlan で作成・スクリプトプロパティ PAYMENT_LINK_*） |
 | 支払い・退会・プラン変更の説明 | `payment.html` の各 `.pay-section` |
 | 申込の3ステップ | `index.html` 末尾 `#apply` の `.apply-steps` |
 | 記事テーマチラ見せ追加 | `index.html` の `.services-articles ul` |
