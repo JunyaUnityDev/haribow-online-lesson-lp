@@ -30,3 +30,9 @@ exclude:
 author:
   name: HARIBOW
   email: ""
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/hero-poster.jpg
