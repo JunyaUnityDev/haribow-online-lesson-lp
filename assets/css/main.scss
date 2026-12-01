@@ -1061,7 +1061,7 @@ img {
   }
 }
 
-// 経歴アコーディオン内は中央寄せの講師セクション内でも左寄せに
+// 実績アコーディオン内は中央寄せのセクション内でも左寄せに
 .creds .creds-details {
   max-width: $max-width-narrow;
   margin: 0 auto;
@@ -1140,7 +1140,7 @@ img {
 }
 
 // ============================================================
-// LP - Creds (講師実績)
+// LP - Creds（チーム実績。.team と併用）
 // ============================================================
 
 .creds {
@@ -1920,4 +1920,459 @@ img {
     .pd-key { display: block; margin-bottom: 2px; }
     .principles-note { font-size: 14px; }
   }
+}
+
+// ============================================================
+// LP - ヒーローの料金表示
+// ============================================================
+
+.hero .hero-price {
+  margin: -24px 0 32px;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  color: $color-dark-beige;
+}
+.hero--video .hero-price {
+  color: rgba(255,255,255,0.88);
+  text-shadow: 0 1px 14px rgba(0,0,0,0.45);
+}
+@media (max-width: 768px) {
+  .hero .hero-price { margin: -16px 0 24px; font-size: 13px; }
+}
+
+// ============================================================
+// LP - HARIBOWについて（チーム）
+// ============================================================
+
+.team {
+  .team-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: $max-width-narrow;
+    margin: 0 auto 36px;
+  }
+
+  .team-fact {
+    background: $color-pure-white;
+    border: 1px solid $color-line;
+    border-radius: 16px;
+    padding: 24px 18px;
+    text-align: center;
+  }
+
+  .team-fact-big {
+    font-family: $font-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: $color-terracotta;
+    margin-bottom: 6px;
+  }
+
+  .team-fact-small {
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: $color-dark-beige;
+    margin: 0;
+  }
+
+  .team-body {
+    max-width: $max-width-narrow;
+    margin: 0 auto 32px;
+
+    p {
+      font-size: 15px;
+      line-height: 1.95;
+      color: $color-charcoal;
+      margin-bottom: 12px;
+    }
+  }
+
+  .creds-details {
+    max-width: $max-width-narrow;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  @media (max-width: 768px) {
+    .team-facts { grid-template-columns: 1fr; gap: 10px; }
+    .team-fact { padding: 18px 16px; }
+    .team-fact-big { font-size: 20px; }
+    .team-body p { font-size: 14px; }
+  }
+}
+
+// ============================================================
+// LP - サービス：プラン限定カード
+// ============================================================
+
+.services .service-card--plan {
+  grid-column: 1 / -1;
+  border-color: rgba($color-terracotta, 0.5);
+  background: $color-pure-white;
+}
+
+.plan-badge {
+  display: inline-block;
+  font-family: $font-sans;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: $color-terracotta;
+  border: 1px solid rgba($color-terracotta, 0.45);
+  border-radius: 999px;
+  padding: 4px 14px;
+  margin-bottom: 14px;
+}
+
+// ============================================================
+// LP - 料金：2プラン＋比較表
+// ============================================================
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+  align-items: stretch;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+.pricing .plan-card,
+.plan-card {
+  max-width: none;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 40px 32px;
+  text-align: center;
+
+  .pricing-list { flex: 1; }
+
+  @media (max-width: 768px) {
+    padding: 32px 22px;
+  }
+}
+
+.plan-card--feedback {
+  border-color: rgba($color-terracotta, 0.5) !important;
+}
+
+.plan-name {
+  font-family: $font-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: $color-charcoal;
+  margin-bottom: 6px;
+}
+
+.plan-for {
+  font-size: 13px;
+  color: $color-terracotta;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.plan-cta {
+  display: block;
+  padding: 15px 20px;
+  background-color: $color-terracotta;
+  color: $color-pure-white;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 12px;
+  letter-spacing: 0.06em;
+  text-align: center;
+
+  &:hover { opacity: 0.9; color: $color-pure-white; }
+}
+
+.plan-cta--outline {
+  background: transparent;
+  color: $color-terracotta;
+  border: 1.5px solid $color-terracotta;
+  &:hover { color: $color-terracotta; }
+}
+
+.plan-compare {
+  max-width: 640px;
+  margin: 40px auto 0;
+  overflow-x: auto;
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: $color-pure-white;
+    border: 1px solid $color-line;
+    border-radius: 14px;
+    overflow: hidden;
+    font-size: 14px;
+  }
+
+  th, td {
+    padding: 12px 14px;
+    border-bottom: 1px solid $color-line;
+    text-align: center;
+    line-height: 1.6;
+  }
+
+  thead th {
+    font-family: $font-serif;
+    font-size: 14px;
+    color: $color-charcoal;
+    background: $color-warm-beige;
+  }
+
+  tbody th {
+    text-align: left;
+    font-weight: 500;
+    color: $color-charcoal;
+  }
+
+  td { color: $color-dark-beige; white-space: nowrap; }
+
+  tr:last-child th, tr:last-child td { border-bottom: none; }
+
+  .plan-compare-diff {
+    background: rgba($color-terracotta, 0.05);
+    th, td { color: $color-terracotta; font-weight: 700; }
+  }
+
+  @media (max-width: 768px) {
+    table { font-size: 13px; }
+    th, td { padding: 10px 8px; }
+  }
+}
+
+.plan-note {
+  max-width: 640px;
+  margin: 24px auto 0;
+  font-size: 13.5px;
+  line-height: 1.9;
+  color: $color-dark-beige;
+  text-align: center;
+}
+
+// ============================================================
+// LP - 申込の3ステップ
+// ============================================================
+
+.apply-steps {
+  list-style: none;
+  max-width: 560px;
+  margin: 0 auto 36px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: left;
+}
+
+.apply-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: $color-pure-white;
+  border: 1px solid $color-line;
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+
+.apply-step-num {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: $color-terracotta;
+  color: $color-pure-white;
+  font-family: $font-serif;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.apply-step-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: $color-charcoal;
+  margin-bottom: 2px;
+  line-height: 1.6;
+}
+
+.apply-step-text {
+  font-size: 13.5px;
+  line-height: 1.8;
+  color: $color-dark-beige;
+  margin: 0;
+
+  a { color: $color-terracotta; text-decoration: underline; }
+}
+
+.apply .apply-note a,
+.apply .apply-sns a { color: $color-terracotta; text-decoration: underline; }
+
+.apply .apply-sns {
+  margin-top: 14px;
+  font-size: 13px;
+  color: $color-dark-beige;
+}
+
+// ============================================================
+// お支払いページ（payment.html）
+// ============================================================
+
+.pay-hero {
+  background: $color-off-white;
+  padding: 72px 0 40px;
+  text-align: center;
+
+  .pay-title {
+    font-family: $font-serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: $color-charcoal;
+    margin-bottom: 14px;
+  }
+
+  .pay-lead {
+    font-size: 15px;
+    line-height: 1.9;
+    color: $color-dark-beige;
+  }
+
+  @media (max-width: 768px) {
+    padding: 48px 0 28px;
+    .pay-title { font-size: 27px; }
+    .pay-lead { font-size: 14px; text-align: left; }
+  }
+}
+
+.pay-progress {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 0;
+  margin: 28px auto 0;
+  flex-wrap: wrap;
+
+  li {
+    font-size: 12.5px;
+    color: $color-faint;
+    border: 1px solid $color-line;
+    border-radius: 999px;
+    padding: 5px 12px;
+    background: $color-pure-white;
+  }
+
+  .is-current {
+    color: $color-pure-white;
+    background: $color-terracotta;
+    border-color: $color-terracotta;
+    font-weight: 700;
+  }
+}
+
+.pay-section {
+  padding: 48px 0;
+
+  &:nth-of-type(even) { background: $color-warm-beige; }
+
+  .pay-h2 {
+    font-family: $font-serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: $color-charcoal;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid $color-line;
+  }
+
+  p, li {
+    font-size: 15px;
+    line-height: 1.9;
+    color: $color-charcoal;
+  }
+
+  p { margin-bottom: 12px; }
+
+  .pay-small {
+    font-size: 13px;
+    color: $color-dark-beige;
+  }
+
+  @media (max-width: 768px) {
+    padding: 36px 0;
+    .pay-h2 { font-size: 20px; }
+    p, li { font-size: 14.5px; }
+  }
+}
+
+.pay-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px;
+
+  li {
+    position: relative;
+    padding: 10px 0 10px 20px;
+    border-bottom: 1px solid $color-line;
+
+    &:before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 1.35em;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: $color-terracotta;
+    }
+
+    &:last-child { border-bottom: none; }
+  }
+
+  strong { color: $color-charcoal; }
+}
+
+.pay-steps {
+  margin: 0 0 12px;
+  max-width: none;
+  text-align: left;
+}
+
+.pay-box {
+  background: $color-pure-white;
+  border: 1px solid $color-line;
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-bottom: 12px;
+
+  .pay-box-key {
+    font-weight: 700;
+    color: $color-terracotta;
+    margin-bottom: 4px;
+  }
+
+  p:last-child { margin-bottom: 0; }
+}
+
+.pay-line-cta {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 14px 32px;
+  border: 1.5px solid $color-terracotta;
+  border-radius: 12px;
+  color: $color-terracotta;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+
+  &:hover { opacity: 0.85; color: $color-terracotta; }
 }

@@ -1,10 +1,10 @@
-# HARIBOW Online Lesson 募集LP
+# HARIBOW Online School 募集LP
 
-HARIBOW Online Lesson の **受講者募集用ランディングページ**。Jekyll + GitHub Pages。
+HARIBOW Online School の **受講者募集用ランディングページ**。Jekyll + GitHub Pages。
 
 ## 公開URL
 
-https://junyaunitydev.github.io/haribow-online-lesson-lp/
+https://online.haribow.com/ （お支払いページ: https://online.haribow.com/payment.html ）
 
 ## ローカルプレビュー
 
@@ -14,7 +14,7 @@ bundle install   # 初回のみ
 bundle exec jekyll serve
 ```
 
-→ http://localhost:4000/haribow-online-lesson-lp/
+→ http://localhost:4000/
 
 ## ファイル構成
 
@@ -28,18 +28,20 @@ haribow-online-lesson-lp/
 │   └── footer.html
 ├── assets/
 │   ├── css/main.scss        ← 既存記事サイトのCSS+LP固有スタイル
-│   └── images/junya.jpg     ← JUNYAプロフィール写真
+│   └── images/              ← ヒーローポスター等
 ├── index.html               ← LP本体（全セクション）
+├── payment.html             ← お支払いとはじめ方（プラン選択→Square、支払い後の流れ）
 └── .github/workflows/jekyll.yml ← GitHub Actions デプロイ
 ```
 
 ## セクション構成（MVP）
 
 1. ヒーロー（キャッチコピー + CTA）
-2. 講師紹介（実績・出演歴）
-3. サービス内容（動画提出 / LINE練習bot / 月次配信記事）
-4. 料金（月額¥3,000）
-5. 申込CTA
+2. HARIBOWについて（チームの実績・出演歴。個人を売りにしない）
+3. サービス内容（ロードマップ / コレオライブラリ・技辞典 / 練習の記録・LINE質問 / 毎月の記事 / 月一フィードバック＝フィードバックプランのみ）
+4. 料金（2プラン：ロードマッププラン ¥2,000/月・フィードバックプラン ¥3,000/月、税込）
+5. FAQ
+6. 申込の3ステップ（①フォーム ②payment.htmlで支払い ③公式LINEにフルネーム）
 
 ## 編集ガイド
 
@@ -57,7 +59,11 @@ haribow-online-lesson-lp/
 
 ## 申込フォーム
 
-現状プレースホルダー（`href="#"`）。Google Form を作成したら、`index.html` 末尾 `.apply-cta` の `href` を差し替える。
+Google Form（https://forms.gle/TSrVRYBXmF4NHcK59）。`index.html` 末尾 `.apply-cta` の `href`。
+
+## Square 決済リンク
+
+`payment.html` の `href="SQUARE_LINK_ROADMAP"` / `href="SQUARE_LINK_FEEDBACK"` をSquareの定期課金チェックアウトURLに差し替える（未設定のままだとボタンが動かない）。
 
 ## 親プロジェクトとの連携
 

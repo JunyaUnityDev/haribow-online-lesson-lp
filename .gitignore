@@ -6,3 +6,6 @@ Gemfile.lock
 .DS_Store
 node_modules/
 vendor/
+
+# チラシ作成時のデバッグ画像（個人の顔の切り抜きを含む）は入れない
+flyer/debug_*.png

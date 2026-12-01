@@ -1,8 +1,8 @@
-title: HARIBOW Online Lesson
+title: HARIBOW Online School
 tagline: 続けられる、ダブルダッチ
-description: 世界一のダブルダッチプレイヤーJUNYAが直接フィードバックする月額制オンラインレッスン。1人で続けられない人のための、伴走型レッスン。
-url: https://junyaunitydev.github.io
-baseurl: /haribow-online-lesson-lp
+description: 世界一のダブルダッチチームHARIBOWのオンラインスクール。技を順番に練習できるロードマップで、ひとりでも続けられる。月2,000円（税込）から。
+url: https://online.haribow.com
+baseurl: ""
 
 markdown: kramdown
 highlighter: rouge
@@ -22,7 +22,8 @@ exclude:
   - vendor
   - README.md
   - CLAUDE.md
+  - flyer
 
 author:
-  name: JUNYA
+  name: HARIBOW
   email: ""
