@@ -114,9 +114,9 @@ draw.text((PAD, y), "ACHIEVEMENTS", font=f_tag, fill=TERRA)
 y += 64
 
 for c in [
-    "Double Dutch Contest World 2025  優勝（世界一）",
-    "Britain's Got Talent 2024  ゴールデンブザー獲得",
-    "NBA Global Games Abu Dhabi 2024  出演",
+    "2025 IJRU世界選手権  優勝（世界一）",
+    "Britain's Got Talent 2024  史上初の観客ゴールデンブザー",
+    "NBA アブダビ  約2万人アリーナのハーフタイムショー",
 ]:
     draw.text((PAD + 10, y), "·  " + c, font=f_item, fill=WHITE)
     y += 80
@@ -154,7 +154,7 @@ draw.text((PAD, y_cta + 248),
           "· ロードマッププラン ¥2,000　· フィードバックプラン ¥3,000",
           font=f(F8, 46), fill=BG_DARK)
 draw.text((PAD, y_cta + 316),
-          "· クレジットカード自動引き落とし　· いつでも退会可能",
+          "· カードで毎月自動決済　· 退会はLINEで連絡（10日までなら当月末）",
           font=f(F8, 46), fill=BG_DARK)
 
 # QR
