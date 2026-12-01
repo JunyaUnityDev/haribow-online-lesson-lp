@@ -2376,3 +2376,12 @@ img {
 
   &:hover { opacity: 0.85; color: $color-terracotta; }
 }
+
+/* フィードバックプランだけにある項目（2026/12/01） */
+.pricing-list li.plan-extra {
+  color: $color-terracotta;
+  font-weight: 700;
+  border-top: 1px dashed currentColor;
+  padding-top: .9em;
+  margin-top: .3em;
+}
